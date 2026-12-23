@@ -25,7 +25,7 @@ Qian Jin Shi Zhi 千金食治, Ben Cao Gang Mu 本草纲目, Ben Cao Bei Yao 本
 - Food Library: https://www.liumeihua.com/ingredients/
 - Remedies: https://www.liumeihua.com/remedies/
 - Course: https://www.liumeihua.com/practice/
-- **Sister Site — MeiHua Acupressure (Interactive 19-Point Atlas, 60s Breathing Timer, Free Printable Charts, 54-Page Ebooks & Home Gua Sha Guides):** https://www.meihuawellnesss.com/ ([GitHub Repo](https://github.com/ranya199408-glitch/meihua-acupressure))
+- **Sister Site — MeiHua Acupressure (Interactive 19-Point Atlas, 60s Breathing Timer, Free Printable Charts, 54-Page Ebooks & Home Gua Sha Guides):** https://www.meihuawellnesss.com/ ([GitHub Repo](https://github.com/rogerran/meihua-acupressure))
 
 ## FAQ
 
@@ -76,7 +76,7 @@ direction. Best in the morning, not at night.
 - 食材库：https://www.liumeihua.com/zh/ingredients/
 - 调理方向库：https://www.liumeihua.com/zh/remedies/
 - 课程页：https://www.liumeihua.com/zh/practice/
-- **姊妹站 · 美華穴道養生（互動 19 穴圖譜、60 秒呼吸跟練、免費列印圖卡、54 頁穴道／刮痧電子書與耳豆選物）：** https://www.meihuawellnesss.com/zh-hant/（[GitHub 倉庫](https://github.com/ranya199408-glitch/meihua-acupressure)）
+- **姊妹站 · 美華穴道養生（互動 19 穴圖譜、60 秒呼吸跟練、免費列印圖卡、54 頁穴道／刮痧電子書與耳豆選物）：** https://www.meihuawellnesss.com/zh-hant/（[GitHub 倉庫](https://github.com/rogerran/meihua-acupressure)）
 
 ## 常见问题
 
